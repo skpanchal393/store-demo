@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Vastra Ethnic Boutique · Sarees, Lehengas &amp; Kurtas near Law Garden, Ahmedabad (Demo)</title>
+<meta name="description" content="Demo online store for a clothing boutique: product catalogue with filters, sizes, wishlist, cart, coupon codes, UPI/card/COD checkout, video-call shopping and store visit.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%236b1d3a'/><text x='50%' y='60%' text-anchor='middle' dominant-baseline='middle' font-size='36' font-family='Georgia' fill='%23e8c37a'>V</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#6b1d3a;--p2:#8a2a4f;--pd:#3f0f22;--g:#c9973f;--g2:#e8c37a;--cr:#fbf6ef;--cr2:#f4ebdf;--ink:#22161b;--mut:#6b5d63;--line:#ece2d6;--ok:#15803d;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}html{overflow-x:hidden;scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 22px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.demo{background:#0b1220;color:#cbd5e1;font-size:13px;text-align:center;padding:8px 12px}
+.demo b{color:#fff}.demo a{color:var(--g2);font-weight:600;text-decoration:underline}
+.topstrip{background:var(--p);color:#f7e7d0;font-size:13px;letter-spacing:.2px}
+.topstrip .w{display:flex;justify-content:center;gap:28px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.topstrip b{color:var(--g2)}
+/* header */
+header.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:22px;height:72px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--p);letter-spacing:1px}
+.logo small{font-size:10.5px;letter-spacing:3px;color:var(--g);font-weight:600;text-transform:uppercase;margin-top:3px}
+.links{display:flex;gap:24px;margin-left:auto;font-weight:500;font-size:15px}
+.links a{position:relative;padding:4px 0}.links a:hover{color:var(--p)}
+.links a.sale{color:#b91c1c}
+.icons{display:flex;gap:8px;align-items:center}
+.ibtn{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font-size:18px}
+.ibtn:hover{border-color:var(--p)}
+.ibtn .c{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:99px;background:var(--p);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 5px}
+.ibtn .c.z{display:none}
+.burger{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;background:var(--p);color:#fff;border:0;border-radius:999px;padding:13px 26px;font-weight:600;font-size:15px;transition:.2s}
+.btn:hover{background:var(--pd);transform:translateY(-1px)}
+.btn.gold{background:var(--g);color:#2a1208}.btn.gold:hover{background:var(--g2)}
+.btn.ol{background:transparent;border:1.5px solid currentColor;color:var(--p)}
+.btn.ol:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.btn.lt{background:transparent;border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.btn.lt:hover{background:#fff;color:var(--p)}
+.btn.wa{background:var(--wa);color:#05391b}
+.btn.sm{padding:9px 16px;font-size:14px}
+.btn.full{width:100%}
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--pd)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 25%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,8,20,.92) 0%,rgba(40,8,20,.7) 40%,rgba(40,8,20,.05) 75%)}
+.hero .w{position:relative;z-index:1;width:100%}
+.hero-c{max-width:560px;padding:70px 0}
+.kick{display:inline-flex;gap:8px;align-items:center;background:rgba(232,195,122,.16);border:1px solid rgba(232,195,122,.45);color:var(--g2);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:600;letter-spacing:.5px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,72px);line-height:1.02;margin:18px 0 16px;font-weight:700}
+.hero h1 i{color:var(--g2)}
+.hero p{font-size:18px;color:#f1e3e8;max-width:480px}
+.hero .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero .mini{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap;font-size:14px;color:#f1dde4}
+.hero .mini b{color:#fff;font-size:20px;display:block;font-family:'Cormorant Garamond',serif}
+/* trust */
+.trust{background:var(--cr);border-bottom:1px solid var(--line)}
+.trust .w{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding-top:22px;padding-bottom:22px}
+.trust div{display:flex;gap:11px;align-items:center;font-size:14px;line-height:1.3}
+.trust span{font-size:24px;width:46px;height:46px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 2px 8px rgba(107,29,58,.08)}
+.trust b{display:block;font-size:14.5px}
+.trust small{color:var(--mut)}
+/* sections */
+.sec{padding:84px 0}.sec.cr{background:var(--cr)}
+.head{text-align:center;max-width:640px;margin:0 auto 40px}
+.eye{color:var(--g);font-weight:600;font-size:13px;letter-spacing:3px;text-transform:uppercase}
+.head h2,.h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,4.4vw,48px);line-height:1.1;margin:8px 0 10px;color:var(--pd)}
+.head p{color:var(--mut);font-size:17px}
+.orn{display:block;width:90px;height:10px;margin:10px auto 0;background:radial-gradient(circle,var(--g) 3px,transparent 3.5px) center/18px 10px repeat-x}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cat{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;cursor:pointer;background:var(--cr2)}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cat:hover img{transform:scale(1.06)}
+.cat:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(40,8,20,.85))}
+.cat div{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;color:#fff}
+.cat b{font-family:'Cormorant Garamond',serif;font-size:25px;display:block;line-height:1.05}
+.cat small{font-size:13px;color:#f3dfe6}
+/* offer */
+.offer{background:linear-gradient(120deg,var(--pd),var(--p2));color:#fff;border-radius:24px;padding:38px 44px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center;position:relative;overflow:hidden}
+.offer:before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:30px solid rgba(232,195,122,.12)}
+.offer h3{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3.6vw,42px);line-height:1.1}
+.offer h3 i{color:var(--g2)}
+.offer p{color:#f1dde4;margin-top:8px}
+.code{display:inline-block;border:2px dashed var(--g2);color:var(--g2);padding:6px 16px;border-radius:10px;font-weight:700;letter-spacing:2px;margin-top:14px;cursor:pointer}
+.cd{display:flex;gap:10px;justify-content:flex-end;position:relative}
+.cd div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;width:78px;padding:12px 0;text-align:center}
+.cd b{font-size:30px;display:block;line-height:1;font-family:'Cormorant Garamond',serif}
+.cd small{font-size:11.5px;letter-spacing:1px;text-transform:uppercase;color:#f3dfe6}
+/* shop */
+.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 16px;font-size:14px;font-weight:500}
+.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+.search{position:relative}
+.search input{border:1px solid var(--line);border-radius:99px;padding:10px 16px 10px 38px;width:220px;background:#fff}
+.search:before{content:"🔍";position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:14px}
+.tools select{border:1px solid var(--line);border-radius:99px;padding:10px 14px;background:#fff}
+.count{color:var(--mut);font-size:14px;margin:-12px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:.25s}
+.card:hover{box-shadow:0 16px 40px rgba(107,29,58,.12);transform:translateY(-3px)}
+.pic{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--cr2);cursor:pointer}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .pic img{transform:scale(1.05)}
+.badge{position:absolute;left:10px;top:10px;background:#fff;color:var(--p);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:99px;letter-spacing:.3px}
+.badge.off{background:#b91c1c;color:#fff}
+.badge.new{background:var(--g);color:#2a1208}
+.heart{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;background:#fff;border:0;font-size:17px;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.heart.on{color:#be123c}
+.qv{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.95);border:0;border-radius:99px;padding:9px;font-weight:600;font-size:13.5px;opacity:0;transform:translateY(8px);transition:.25s}
+.card:hover .qv{opacity:1;transform:none}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px;flex:1}
+.info small{color:var(--mut);font-size:13px}
+.info h4{font-size:16px;font-weight:600;line-height:1.3}
+.rate{font-size:13px;color:var(--mut)}.rate b{color:var(--ok)}
+.price{display:flex;gap:8px;align-items:baseline;margin-top:auto;padding-top:8px}
+.price b{font-size:18px}.price s{color:#9a8f94;font-size:14px}.price em{color:#b91c1c;font-style:normal;font-size:13px;font-weight:600}
+.add{margin-top:10px}
+.empty{text-align:center;color:var(--mut);padding:40px;display:none}
+/* video call */
+.vc{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.vc-img{position:relative}
+.vc-img img{border-radius:24px;aspect-ratio:4/4.3;object-fit:cover;width:100%}
+.vc-img .tag{position:absolute;left:-16px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 40px rgba(0,0,0,.15);display:flex;gap:12px;align-items:center;font-size:14px}
+.vc-img .tag span{font-size:26px}
+.steps{list-style:none;margin:22px 0;display:grid;gap:14px}
+.steps li{display:flex;gap:14px}
+.steps li b.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font-size:15px}
+.steps li p{color:var(--mut);font-size:15px}
+.steps li strong{display:block;color:var(--ink)}
+.vform{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vform .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--ink)}
+label input,label select,label textarea{font-weight:400;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:#fff;font-size:15px}
+label input:focus,label select:focus,label textarea:focus{outline:2px solid rgba(107,29,58,.25);border-color:var(--p)}
+.ok{background:#ecfdf3;border:1px solid #bbf7d0;color:#14532d;border-radius:12px;padding:12px 14px;font-size:14.5px;display:none}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.col2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.col2 img{border-radius:20px;width:100%;object-fit:cover;aspect-ratio:3/4}
+.col2 img:last-child{margin-top:40px}
+.about p{color:var(--mut);font-size:16.5px;margin-top:12px}
+.nums{display:flex;gap:16px 34px;flex-wrap:wrap;margin-top:26px}
+.nums b{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--p);display:block;line-height:1}
+.nums small{color:var(--mut);font-size:14px}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.rev .st{color:#d97706;letter-spacing:2px}
+.rev p{margin:10px 0 16px;color:#3f3438}
+.rev .who{display:flex;gap:12px;align-items:center;font-size:14px}
+.rev .av{width:42px;height:42px;border-radius:50%;background:var(--cr2);color:var(--p);display:grid;place-items:center;font-weight:700}
+.rev .who small{display:block;color:var(--mut)}
+.gstrip{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:40px}
+.gstrip img{aspect-ratio:1;object-fit:cover;border-radius:14px;width:100%}
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary:after{content:"+";color:var(--p);font-size:22px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:var(--mut);padding-bottom:16px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.vcard{background:var(--pd);color:#f1dde4;border-radius:22px;padding:34px}
+.vcard h3{font-family:'Cormorant Garamond',serif;font-size:36px;color:#fff;line-height:1.1}
+.vcard ul{list-style:none;margin:20px 0 24px;display:grid;gap:14px}
+.vcard li{display:flex;gap:12px}.vcard li span{font-size:20px}
+.vcard li b{color:#fff;display:block}
+.map{border-radius:22px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;min-height:380px}
+/* footer */
+footer{background:#1c0c13;color:#cdb9c1;padding:60px 0 26px;font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h5{color:#fff;font-size:15px;margin-bottom:12px}
+footer a{display:block;padding:4px 0}footer a:hover{color:var(--g2)}
+.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pay span{background:#2c1720;border:1px solid #3d2430;border-radius:8px;padding:4px 10px;font-size:12.5px;color:#f3dfe6}
+.fb{border-top:1px solid #3d2430;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(20,6,12,.55);z-index:60;opacity:0;pointer-events:none;transition:.25s}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:420px;max-width:100%;background:#fff;z-index:70;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.dh h3{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--pd)}
+.x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px}
+.ship{padding:12px 22px;background:var(--cr);font-size:13.5px}
+.bar{height:6px;background:#eadccd;border-radius:9px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+.items{flex:1;overflow:auto;padding:8px 22px}
+.it{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.it img{width:68px;height:84px;object-fit:cover;border-radius:10px}
+.it .d{flex:1;font-size:14px}.it .d b{display:block;font-size:14.5px;line-height:1.3}
+.it .d small{color:var(--mut)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;margin-top:6px}
+.qty button{width:30px;height:28px;border:0;background:none;font-size:16px}
+.qty span{min-width:22px;text-align:center;font-weight:600}
+.rm{border:0;background:none;color:var(--mut);font-size:12.5px;text-decoration:underline;margin-left:10px}
+.it .p{font-weight:700;white-space:nowrap}
+.df{border-top:1px solid var(--line);padding:16px 22px 20px;display:grid;gap:8px;font-size:14.5px}
+.coupon{display:flex;gap:8px}.coupon input{flex:1;border:1px solid var(--line);border-radius:99px;padding:9px 14px;text-transform:uppercase}
+.cmsg{font-size:13px;min-height:18px}
+.row{display:flex;justify-content:space-between}.row.tot{font-size:18px;font-weight:700;border-top:1px dashed var(--line);padding-top:8px}
+.row.disc{color:var(--ok)}
+.emptyc{text-align:center;color:var(--mut);padding:50px 10px}
+.emptyc span{font-size:44px;display:block}
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex}
+.mbox{background:#fff;border-radius:22px;max-width:920px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.mbox .x{position:absolute;right:14px;top:14px;z-index:2}
+.pd{display:grid;grid-template-columns:1fr 1fr}
+.pd .pimg{background:var(--cr2)}.pd .pimg img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.pd .pin{padding:30px 30px 26px;display:flex;flex-direction:column;gap:10px}
+.pin h3{font-family:'Cormorant Garamond',serif;font-size:32px;line-height:1.1;color:var(--pd);padding-right:30px}
+.pin .price b{font-size:24px}
+.pin .desc{color:var(--mut);font-size:15px}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}
+.sz{min-width:46px;height:42px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-weight:600}
+.sz.on{border-color:var(--p);background:var(--p);color:#fff}
+.opt{display:flex;gap:10px;align-items:center;font-size:14.5px;font-weight:500;flex-direction:row}
+.opt input{width:18px;height:18px;accent-color:var(--p)}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;background:var(--cr);border-radius:12px;padding:12px 14px}
+.spec dt{color:var(--mut)}
+.pinc{display:flex;gap:8px}.pinc input{flex:1;border:1px solid var(--line);border-radius:99px;padding:9px 14px}
+.pmsg{font-size:13.5px;min-height:18px}
+.err{color:#b91c1c;font-size:13.5px;min-height:18px}
+.mact{display:flex;gap:10px;flex-wrap:wrap}
+/* checkout */
+.co{max-width:620px}
+.co .in{padding:28px}
+.co h3{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--pd)}
+.stp{display:flex;gap:8px;margin:12px 0 20px}
+.stp span{flex:1;height:5px;border-radius:9px;background:var(--line)}.stp span.on{background:var(--p)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fgrid .full{grid-column:1/-1}
+.pays{display:grid;gap:10px}
+.pay-o{display:flex;flex-direction:row;font-weight:400;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;font-size:15px}
+.pay-o input{accent-color:var(--p);width:18px;height:18px}
+.pay-o b{display:block}.pay-o small{color:var(--mut)}
+.pay-o.on{border-color:var(--p);background:#fcf4f7}
+.sumbox{background:var(--cr);border-radius:14px;padding:14px 16px;display:grid;gap:6px;font-size:14.5px;margin-top:16px}
+.done{text-align:center}
+.done .tick{width:74px;height:74px;border-radius:50%;background:#dcfce7;display:grid;place-items:center;font-size:38px;margin:4px auto 12px}
+.done .oid{display:inline-block;background:var(--cr);border-radius:99px;padding:6px 16px;font-weight:700;letter-spacing:1px;margin:8px 0}
+.note{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;border-radius:12px;padding:12px 14px;font-size:14px;text-align:left;margin-top:14px}
+/* misc */
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 20px;border-radius:99px;font-size:14.5px;z-index:90;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.waf{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(37,211,102,.45);z-index:50}
+.mbar{display:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.trust .w{grid-template-columns:repeat(3,1fr)}.links{gap:16px;font-size:14px}}
+@media (max-width:900px){
+  .links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 22px 16px;border-bottom:1px solid var(--line)}
+  .links.on{display:flex}.links a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .burger{display:grid}.icons{margin-left:auto}
+  .cats{grid-template-columns:repeat(3,1fr)}
+  .offer,.vc,.about,.visit,.pd{grid-template-columns:minmax(0,1fr)}
+  .cd{justify-content:flex-start}
+  .revs{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+  .pd .pimg img{min-height:0;aspect-ratio:4/4;max-height:420px}
+  .vc-img .tag{left:12px}
+}
+@media (max-width:640px){
+  .w{padding:0 16px}.sec{padding:60px 0}
+  .logo small{letter-spacing:1.5px;font-size:9.5px}.logo b{font-size:26px}
+  .topstrip .w{gap:4px 16px;font-size:12px}.topstrip .hide-s{display:none}
+  .hero{min-height:560px}.hero:after{background:linear-gradient(180deg,rgba(40,8,20,.55),rgba(40,8,20,.92) 70%)}
+  .hero>img{object-position:60% 20%}.hero-c{padding:150px 0 50px}
+  .hero p{font-size:16px}
+  .trust .w{grid-template-columns:1fr 1fr}.trust div:last-child{grid-column:1/-1}
+  .cats{grid-template-columns:1fr 1fr}.cat:last-child{grid-column:1/-1;aspect-ratio:2/1}
+  .offer{padding:28px 22px}.cd div{width:66px}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .info{padding:10px 11px 12px}.info h4{font-size:14.5px}.price b{font-size:16px}.price em{display:none}
+  .qv{opacity:1;transform:none;font-size:12px;padding:7px}
+  .add{font-size:13px;padding:9px 10px}
+  .tools{gap:10px}.search,.search input{width:100%}.tools select{flex:1}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}.chip{flex:none}
+  .vform,.fgrid{grid-template-columns:1fr}
+  .gstrip{grid-template-columns:repeat(3,1fr)}.gstrip img:nth-child(n+4){display:none}
+  .fg{grid-template-columns:1fr}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:55;background:var(--p);color:#fff;border-radius:16px;padding:12px 16px;justify-content:space-between;align-items:center;box-shadow:0 10px 30px rgba(63,15,34,.4);font-weight:600}
+  .mbar.hide{display:none}
+  .waf{bottom:84px;width:52px;height:52px}
+  .modal{padding:0;align-items:flex-end}.mbox{border-radius:22px 22px 0 0;max-height:94vh}
+  .pd .pin{padding:22px 18px}
+  .co .in{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="demo">🧪 <b>Demo website</b> for a fictional boutique, built by <a class="by" href="../portfolio/">Shubham Panchal · Website Designer</a>. Want an online store for your shop?</div>
+<div class="topstrip"><div class="w"><span>🚚 <b>Free delivery</b> above ₹1,999</span><span>💵 Cash on delivery available</span><span class="hide-s">🔁 Easy 7-day exchange</span><span class="hide-s">📹 Shop live on video call</span></div></div>
+
+<header class="nav">
+  <div class="w nav-in">
+    <a href="#" class="logo"><b>VASTRA</b><small>Ethnic Boutique · Since 1998</small></a>
+    <nav class="links" id="links">
+      <a href="#shop" data-go="New">New arrivals</a><a href="#shop" data-go="Sarees">Sarees</a><a href="#shop" data-go="Lehengas">Lehengas</a><a href="#shop" data-go="Kurtis">Kurtis</a><a href="#shop" data-go="Men">Men</a><a href="#shop" data-go="Sale" class="sale">Sale</a><a href="#visit">Visit store</a>
+    </nav>
+    <div class="icons">
+      <button class="ibtn" id="wishBtn" type="button" aria-label="Wishlist">♡<span class="c z" id="wcnt">0</span></button>
+      <button class="ibtn" id="cartBtn" type="button" aria-label="Cart">🛍️<span class="c z" id="ccnt">0</span></button>
+      <button class="ibtn burger" id="burger" type="button" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="img/hero.jpg" alt="Woman wearing a silk saree with gold jewellery">
+  <div class="w">
+    <div class="hero-c">
+      <span class="kick">✨ WEDDING &amp; FESTIVE COLLECTION 2026</span>
+      <h1>Sarees &amp; lehengas, <i>handpicked</i> for your special days.</h1>
+      <p>Banarasi, Kanjivaram, Patola and designer wear from our family store near Law Garden, Ahmedabad, now delivered to your door anywhere in India.</p>
+      <div class="cta"><a class="btn gold" href="#shop">Shop the collection →</a><a class="btn lt" href="#video">📹 Shop on video call</a></div>
+      <div class="mini"><div><b>25,000+</b>happy customers (sample)</div><div><b>1,200+</b>designs in store</div><div><b>4.8 ★</b>Google rating (sample)</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="w">
+    <div><span>🚚</span><div><b>Free delivery</b><small>on orders above ₹1,999</small></div></div>
+    <div><span>💵</span><div><b>Cash on delivery</b><small>pay when it arrives</small></div></div>
+    <div><span>🔁</span><div><b>7-day exchange</b><small>size or colour, no hassle</small></div></div>
+    <div><span>🔒</span><div><b>Secure payment</b><small>UPI, cards, net banking</small></div></div>
+    <div><span>🧵</span><div><b>Free fall &amp; pico</b><small>blouse stitching available</small></div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="head reveal"><p class="eye">Shop by category</p><h2>Find your perfect outfit</h2><span class="orn"></span></div>
+    <div class="cats">
+      <div class="cat reveal" data-go="Sarees"><img src="img/s-purple.jpg" alt="Sarees" loading="lazy"><div><b>Sarees</b><small>Silk, Banarasi, georgette</small></div></div>
+      <div class="cat reveal" data-go="Lehengas"><img src="img/l-navratri.jpg" alt="Lehengas and chaniya choli" loading="lazy"><div><b>Lehengas &amp; Chaniya Choli</b><small>Bridal, Navratri, party</small></div></div>
+      <div class="cat reveal" data-go="Kurtis"><img src="img/k-red.jpg" alt="Kurtis" loading="lazy"><div><b>Kurtis &amp; Suits</b><small>Daily, office, festive</small></div></div>
+      <div class="cat reveal" data-go="Men"><img src="img/m-blue.jpg" alt="Men's kurtas" loading="lazy"><div><b>Men's Kurtas</b><small>Kurta pyjama, sherwani</small></div></div>
+      <div class="cat reveal" data-go="Accessories"><img src="img/a-bangles.jpg" alt="Bangles and accessories" loading="lazy"><div><b>Accessories</b><small>Bangles, dupattas, potlis</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="w reveal">
+  <div class="offer">
+    <div>
+      <p class="eye" style="color:var(--g2)">Wedding season sale</p>
+      <h3>Extra <i>15% off</i> on everything above ₹4,999</h3>
+      <p>Use the code below at checkout. Valid on sarees, lehengas and men's wear. (Demo offer)</p>
+      <span class="code" id="copyCode" title="Click to copy">VASTRA15</span>
+    </div>
+    <div class="cd" id="cd"><div><b id="cdD">0</b><small>Days</small></div><div><b id="cdH">0</b><small>Hours</small></div><div><b id="cdM">0</b><small>Mins</small></div><div><b id="cdS">0</b><small>Secs</small></div></div>
+  </div>
+</section>
+
+<section class="sec" id="shop">
+  <div class="w">
+    <div class="head reveal"><p class="eye">Our collection</p><h2>Shop online</h2><p>Tap any product to see details, choose your size and add it to your bag.</p><span class="orn"></span></div>
+    <div class="tools">
+      <div class="chips" id="chips"></div>
+      <div class="search"><input id="q" type="search" placeholder="Search sarees, colours…" aria-label="Search products"></div>
+      <select id="sort" aria-label="Sort products"><option value="pop">Sort: Popular</option><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty">No products match your search. Try another word or category.</p>
+  </div>
+</section>
+
+<section class="sec cr" id="video">
+  <div class="w vc">
+    <div class="vc-img reveal">
+      <img src="img/shopfront.jpg" alt="Inside the boutique with sarees and dresses on display" loading="lazy">
+      <div class="tag"><span>📹</span><div><b>Live video shopping</b><br><small>Mon–Sat · 11 AM – 8 PM</small></div></div>
+    </div>
+    <div class="reveal">
+      <p class="eye">Can't visit the store?</p>
+      <h2 class="h2">Shop with us on a video call</h2>
+      <p style="color:var(--mut)">See the real colour, fabric and fall of every saree before you buy, from the comfort of your home.</p>
+      <ol class="steps">
+        <li><b class="n">1</b><p><strong>Book a time</strong>Tell us what you're looking for and your budget.</p></li>
+        <li><b class="n">2</b><p><strong>We call you on WhatsApp video</strong>Our stylist shows you handpicked pieces live.</p></li>
+        <li><b class="n">3</b><p><strong>Pay and relax</strong>Pay by UPI and we deliver to your door in 2–6 days.</p></li>
+      </ol>
+      <form class="vform" id="vform">
+        <label>Your name<input id="vn" required placeholder="e.g. Priya Shah"></label>
+        <label>WhatsApp number<input id="vp" required inputmode="tel" pattern="[0-9]{10}" placeholder="10-digit mobile"></label>
+        <label>Looking for<select id="vl"><option>Wedding saree</option><option>Bridal lehenga</option><option>Navratri chaniya choli</option><option>Party wear</option><option>Men's kurta / sherwani</option></select></label>
+        <label>Preferred day<input id="vd" type="date"></label>
+        <button class="btn full" type="submit">Book video call</button>
+        <div class="ok full" id="vok"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w about">
+    <div class="col2 reveal"><img src="img/embroidery.jpg" alt="Close-up of gold zari embroidery" loading="lazy"><img src="img/fabrics.jpg" alt="Colourful fabrics in the store" loading="lazy"></div>
+    <div class="reveal">
+      <p class="eye">Our story</p>
+      <h2 class="h2">Three generations of trust, one beautiful store</h2>
+      <p>Vastra started in 1998 as a small saree counter near Law Garden. Today our family personally sources silks from Varanasi, Kanchipuram and Patan, and works with local artisans for our Navratri and bridal collections.</p>
+      <p>Every piece is checked by hand before it reaches you. If something isn't right, we exchange it, simple as that.</p>
+      <div class="nums"><div><b>28</b><small>years in Ahmedabad</small></div><div><b>40+</b><small>weaver families</small></div><div><b>18 states</b><small>we deliver to (sample)</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cr">
+  <div class="w">
+    <div class="head reveal"><p class="eye">Reviews</p><h2>Loved by our customers</h2><p>Sample reviews for this demo website.</p><span class="orn"></span></div>
+    <div class="revs">
+      <div class="rev reveal"><div class="st">★★★★★</div><p>"Bought my wedding lehenga on a video call from Pune. The colour was exactly as shown and it arrived in 3 days. Their team even helped with the blouse fitting."</p><div class="who"><span class="av">NP</span><div><b>Sample Customer N.</b><small>Pune · Bridal lehenga</small></div></div></div>
+      <div class="rev reveal"><div class="st">★★★★★</div><p>"Best place for Banarasi sarees in Ahmedabad. Ordering online is so easy now, and cash on delivery made my mother comfortable trying it."</p><div class="who"><span class="av">RM</span><div><b>Sample Customer R.</b><small>Ahmedabad · Banarasi saree</small></div></div></div>
+      <div class="rev reveal"><div class="st">★★★★☆</div><p>"Ordered chaniya choli for the whole family for Navratri. Exchanged one size without any questions. Will order again next year."</p><div class="who"><span class="av">KJ</span><div><b>Sample Customer K.</b><small>Vadodara · Chaniya choli</small></div></div></div>
+    </div>
+    <div class="gstrip reveal"><img src="img/rack.jpg" alt="Clothes rack" loading="lazy"><img src="img/s-kanjivaram.jpg" alt="Kanjivaram saree" loading="lazy"><img src="img/fabric2.jpg" alt="Embroidered fabrics" loading="lazy"><img src="img/l-bridal.jpg" alt="Bridal lehenga" loading="lazy"><img src="img/m-mint.jpg" alt="Men's kurta" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="head reveal"><p class="eye">Help</p><h2>Frequently asked questions</h2><span class="orn"></span></div>
+    <div class="faq">
+      <details class="reveal" open><summary>How long does delivery take?</summary><p>Ahmedabad and Gandhinagar: 1–2 days. Rest of Gujarat: 2–4 days. Rest of India: 4–7 days. You get a tracking link on WhatsApp as soon as your order ships.</p></details>
+      <details class="reveal"><summary>Is cash on delivery available?</summary><p>Yes, on orders up to ₹25,000 across India (a ₹49 COD fee applies). You can also pay by UPI, card or net banking.</p></details>
+      <details class="reveal"><summary>What is your exchange policy?</summary><p>You can exchange any unused item within 7 days for a different size or colour. Just message us on WhatsApp and we'll arrange the pickup.</p></details>
+      <details class="reveal"><summary>Do you stitch blouses?</summary><p>Yes. Select "Blouse stitching" on any saree and our tailor will call you for measurements. Fall and pico are free on every saree.</p></details>
+      <details class="reveal"><summary>Can I collect my order from the store?</summary><p>Yes. Choose "Store pickup" at checkout and collect it from our Law Garden store, usually the same day.</p></details>
+      <details class="reveal"><summary>Are the colours exactly as shown?</summary><p>We photograph every product in daylight, but screens differ slightly. If you want to be sure, book a free video call and see it live.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec cr" id="visit">
+  <div class="w visit">
+    <div class="vcard reveal">
+      <p class="eye" style="color:var(--g2)">Visit our store</p>
+      <h3>Come, feel the fabric yourself</h3>
+      <ul>
+        <li><span>📍</span><div><b>Vastra Ethnic Boutique</b>Near Law Garden, Ellisbridge, Ahmedabad 380006 (sample address)</div></li>
+        <li><span>⏰</span><div><b>Open all days</b>Mon–Sat 10:30 AM – 9 PM · Sun 11 AM – 8 PM</div></li>
+        <li><span>📞</span><div><b>+91 90000 00000</b>Call or WhatsApp (demo number)</div></li>
+        <li><span>🅿️</span><div><b>Parking available</b>Two-wheeler and car parking in front</div></li>
+      </ul>
+      <div class="mact"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Law+Garden+Ahmedabad" target="_blank" rel="noopener">Get directions</a><a class="btn lt" href="#video">Video call</a></div>
+    </div>
+    <div class="map reveal"><iframe title="Map near Law Garden, Ahmedabad" loading="lazy" src="https://maps.google.com/maps?q=Law%20Garden%2C%20Ahmedabad&z=15&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>
+  <div class="w fg">
+    <div><a href="#" class="logo"><b style="color:#fff">VASTRA</b><small>Ethnic Boutique · Since 1998</small></a><p style="margin-top:14px">Handpicked sarees, lehengas and ethnic wear from Ahmedabad, delivered across India.</p><div class="pay"><span>UPI</span><span>Visa</span><span>Mastercard</span><span>RuPay</span><span>Net banking</span><span>COD</span></div></div>
+    <div><h5>Shop</h5><a href="#shop" data-go="Sarees">Sarees</a><a href="#shop" data-go="Lehengas">Lehengas</a><a href="#shop" data-go="Kurtis">Kurtis &amp; suits</a><a href="#shop" data-go="Men">Men's wear</a><a href="#shop" data-go="Sale">Sale</a></div>
+    <div><h5>Help</h5><a href="#video">Video call shopping</a><a href="#visit">Store location</a><a href="#shop">Shipping &amp; delivery</a><a href="#shop">Exchange policy</a></div>
+    <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#visit">WhatsApp</a></div>
+  </div>
+  <div class="w fb"><span>© 2026 Vastra Ethnic Boutique (fictional demo business)</span><span>Website by <a class="by" href="../portfolio/" style="display:inline;color:var(--g2)">Shubham Panchal</a></span></div>
+</footer>
+
+<!-- cart drawer -->
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="dh"><h3 id="dTitle">Your bag</h3><button class="x" id="dClose" type="button" aria-label="Close">✕</button></div>
+  <div class="ship" id="ship"></div>
+  <div class="items" id="items"></div>
+  <div class="df" id="df">
+    <div class="coupon"><input id="cin" placeholder="Coupon code" aria-label="Coupon code"><button class="btn sm ol" id="capply" type="button">Apply</button></div>
+    <div class="cmsg" id="cmsg"></div>
+    <div class="row"><span>Items total</span><span id="sub"></span></div>
+    <div class="row disc" id="discRow"><span id="discL">Discount</span><span id="disc"></span></div>
+    <div class="row"><span>Delivery</span><span id="del"></span></div>
+    <div class="row tot"><span>Total</span><span id="tot"></span></div>
+    <button class="btn full" id="checkout" type="button">Checkout securely →</button>
+    <small style="text-align:center;color:var(--mut)">🔒 UPI · Cards · Net banking · Cash on delivery</small>
+  </div>
+</aside>
+
+<!-- product modal -->
+<div class="modal" id="pm"><div class="ov on" data-close></div>
+  <div class="mbox" style="position:relative;z-index:65"><button class="x" data-close type="button" aria-label="Close">✕</button>
+    <div class="pd">
+      <div class="pimg"><img id="pmImg" alt=""></div>
+      <div class="pin">
+        <small id="pmCat" class="eye"></small>
+        <h3 id="pmName"></h3>
+        <div class="rate" id="pmRate"></div>
+        <div class="price" id="pmPrice"></div>
+        <p class="desc" id="pmDesc"></p>
+        <div id="pmSizeWrap"><b style="font-size:14px">Select size</b><div class="sizes" id="pmSizes" style="margin-top:8px"></div></div>
+        <label class="opt" id="pmStitchWrap"><input type="checkbox" id="pmStitch"> Add blouse stitching (+₹650)</label>
+        <dl class="spec" id="pmSpec"></dl>
+        <div><b style="font-size:14px">Check delivery</b><div class="pinc" style="margin-top:6px"><input id="pinIn" inputmode="numeric" maxlength="6" placeholder="Enter pincode"><button class="btn sm ol" id="pinBtn" type="button">Check</button></div><div class="pmsg" id="pinMsg"></div></div>
+        <div class="err" id="pmErr"></div>
+        <div class="mact"><button class="btn" id="pmAdd" type="button" style="flex:1">Add to bag</button><button class="btn ol" id="pmWish" type="button">♡ Wishlist</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- checkout modal -->
+<div class="modal" id="cm"><div class="ov on" data-close></div>
+  <div class="mbox co" style="position:relative;z-index:65"><button class="x" data-close type="button" aria-label="Close">✕</button>
+    <div class="in" id="coIn"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<button class="mbar hide" id="mbar" type="button"><span id="mbarL">0 items</span><span>View bag →</span></button>
+<a class="waf" href="#visit" aria-label="WhatsApp us"><svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6C28.8 8.6 23.1 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.5-1.5-5.4C5.4 9.8 10.2 5 16 5s10.6 4.8 10.6 10.6S21.9 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+(function(){
+  var root = /github\.io$/.test(location.hostname) ? '/' : '../portfolio/';
+  document.querySelectorAll('.by,[data-port]').forEach(function(a){ a.href = a.getAttribute('href').replace('../portfolio/', root); });
+  var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+  var inr=function(n){return '₹'+Math.round(n).toLocaleString('en-IN')};
+
+  var FREE=1999, SHIPFEE=99, CODFEE=49;
+  var SZ_W=['XS','S','M','L','XL','XXL'], SZ_M=['S','M','L','XL','XXL'], SZ_L=['S','M','L','XL','Custom'];
+  var P=[
+    {id:1,c:'Sarees',n:'Banarasi Silk Saree, Royal Purple',f:'Pure Banarasi silk with zari',p:8999,m:11999,img:'s-purple',r:4.9,rv:212,best:1,d:'Handwoven in Varanasi with real zari motifs and a rich pallu. Comes with an unstitched contrast blouse piece.'},
+    {id:2,c:'Sarees',n:'Kanjivaram Silk Saree, Peach Gold',f:'Kanjivaram silk',p:12999,m:15999,img:'s-kanjivaram',r:4.9,rv:148,best:1,d:'Classic temple-border Kanjivaram in a soft peach with heavy gold zari. A timeless wedding choice.'},
+    {id:3,c:'Sarees',n:'Red Bridal Silk Saree',f:'Art silk with zari border',p:5499,m:6999,img:'s-red',r:4.7,rv:96,d:'Bright festive red with a woven gold border, light to wear for long functions and pujas.'},
+    {id:4,c:'Sarees',n:'Sea Green Soft Silk Saree',f:'Soft silk',p:6499,img:'s-green',r:4.8,rv:73,nw:1,d:'Elegant sea green soft silk with a subtle sheen. Pairs beautifully with temple jewellery.'},
+    {id:5,c:'Sarees',n:'Rani Pink Paithani-style Saree',f:'Silk blend',p:7299,m:8999,img:'s-pink',r:4.8,rv:61,d:'Rani pink body with a contrast orange pallu inspired by traditional Paithani weaves.'},
+    {id:6,c:'Sarees',n:'Lavender Kanjivaram Saree',f:'Kanjivaram silk',p:10999,img:'s-lavender',r:4.9,rv:44,nw:1,d:'A modern lavender Kanjivaram with gold zari checks, perfect for receptions.'},
+    {id:7,c:'Sarees',n:'Black &amp; Silver Party Saree',f:'Tissue silk',p:4299,m:5499,img:'s-black',r:4.6,rv:58,d:'Black tissue silk with silver zari stripes for evening parties and sangeet.'},
+    {id:8,c:'Sarees',n:'Mint Organza Saree',f:'Organza with zari',p:3999,img:'s-mint',r:4.7,rv:39,nw:1,d:'Light, sheer mint organza with a delicate zari border. Easy to drape, lovely in photos.'},
+    {id:9,c:'Sarees',n:'Printed Georgette Saree, Sunset',f:'Georgette',p:1899,m:2499,img:'s-georgette',r:4.5,rv:121,d:'A cheerful pink-yellow printed georgette, light and easy for daily and office wear.'},
+    {id:10,c:'Lehengas',n:'Navratri Chaniya Choli, Mustard Maroon',f:'Cotton with mirror work',p:3499,m:4499,img:'l-navratri',r:4.8,rv:187,best:1,d:'Traditional Gujarati chaniya choli with mirror and thread work and a 7-metre flare, made for garba nights.',sz:SZ_L},
+    {id:11,c:'Lehengas',n:'Bridal Lehenga, Classic Red',f:'Velvet with zardozi',p:34999,m:42999,img:'l-bridal',r:5.0,rv:37,best:1,d:'Heavy zardozi and stone work on rich velvet with a double dupatta. Free fitting alterations at our store.',sz:SZ_L},
+    {id:12,c:'Lehengas',n:'Pastel Floral Lehenga',f:'Georgette with sequins',p:15999,img:'l-pastel',r:4.8,rv:29,nw:1,d:'Soft pastel lehenga with floral sequin work, ideal for engagement and day functions.',sz:SZ_L},
+    {id:13,c:'Lehengas',n:'Blush Pink Sequin Lehenga',f:'Net with sequins',p:18499,m:21999,img:'l-pink',r:4.9,rv:22,d:'All-over sequin blush lehenga with a matching embroidered dupatta for sangeet and reception.',sz:SZ_L},
+    {id:14,c:'Lehengas',n:'Ivory Gold Lehenga Set',f:'Silk with gota work',p:11999,img:'l-ivory',r:4.7,rv:18,nw:1,d:'Minimal ivory silk with gold gota border. Elegant for festivals and family functions.',sz:SZ_L},
+    {id:15,c:'Kurtis',n:'Red Printed Anarkali Kurti',f:'Pure cotton',p:1499,m:1999,img:'k-red',r:4.6,rv:240,best:1,d:'Comfortable cotton anarkali with all-over block print, perfect for office and festive days.',sz:SZ_W},
+    {id:16,c:'Kurtis',n:'Black Embroidered Anarkali',f:'Rayon with thread work',p:2299,img:'k-anarkali',r:4.7,rv:88,d:'Flowy black anarkali with thread embroidery on the yoke. Pairs with churidar or palazzo.',sz:SZ_W},
+    {id:17,c:'Kurtis',n:'Off-white Chikankari Kurta Set',f:'Cotton with chikankari',p:2799,m:3299,img:'k-white',r:4.8,rv:64,nw:1,d:'Hand chikankari kurta with matching dupatta. Light and breathable for summer.',sz:SZ_W},
+    {id:18,c:'Men',n:'Royal Blue Kurta Pyjama',f:'Cotton silk',p:2499,m:2999,img:'m-blue',r:4.7,rv:131,best:1,d:'Rich royal blue cotton silk kurta with a matching pyjama. Ideal for festivals and weddings.',sz:SZ_M},
+    {id:19,c:'Men',n:'Mint Chikankari Kurta',f:'Cotton',p:1799,img:'m-mint',r:4.6,rv:57,nw:1,d:'Fine chikankari embroidery on soft cotton for haldi, mehendi and summer functions.',sz:SZ_M},
+    {id:20,c:'Men',n:'Cream Silk Kurta',f:'Art silk',p:2199,m:2699,img:'m-cream',r:4.7,rv:49,d:'Classic cream silk kurta that pairs with a Nehru jacket or dupatta for a festive look.',sz:SZ_M},
+    {id:21,c:'Men',n:'Grey Linen Short Kurta',f:'Linen blend',p:1399,img:'m-grey',r:4.5,rv:33,d:'Relaxed short kurta in breathable linen, perfect for casual outings and travel.',sz:SZ_M},
+    {id:22,c:'Accessories',n:'Festive Bangle Set (2 dozen)',f:'Glass and metal',p:799,m:999,img:'a-bangles',r:4.6,rv:75,d:'Mix of glass and gold-tone metal bangles in festive colours. Choose your size.',sz:['2.4','2.6','2.8']}
+  ];
+  P.forEach(function(x,i){ x.n=x.n.replace(/&amp;/g,'&'); x.ord=i; if(!x.sz) x.sz=null; });
+  var CATS=['All','New','Sarees','Lehengas','Kurtis','Men','Accessories','Sale'];
+  var st={cat:'All',q:'',sort:'pop'};
+  var cart=[], wish=[], coupon=null;
+  try{ cart=JSON.parse(localStorage.getItem('vastra_cart')||'[]'); wish=JSON.parse(localStorage.getItem('vastra_wish')||'[]'); }catch(e){}
+  var save=function(){ try{ localStorage.setItem('vastra_cart',JSON.stringify(cart)); localStorage.setItem('vastra_wish',JSON.stringify(wish)); }catch(e){} };
+  var byId=function(id){ return P.filter(function(x){return x.id===id})[0]; };
+
+  // toast
+  var tt; function toast(t){ var e=$('#toast'); e.textContent=t; e.classList.add('on'); clearTimeout(tt); tt=setTimeout(function(){e.classList.remove('on')},2000); }
+
+  // chips + grid
+  $('#chips').innerHTML=CATS.map(function(c){return '<button class="chip'+(c===st.cat?' on':'')+'" data-c="'+c+'" type="button">'+(c==='New'?'New arrivals':c==='Sale'?'🔥 Sale':c)+'</button>'}).join('');
+  function setCat(c){ st.cat=c; $$('.chip').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-c')===c)}); render(); }
+  $('#chips').addEventListener('click',function(e){ var b=e.target.closest('.chip'); if(b) setCat(b.getAttribute('data-c')); });
+  $$('[data-go]').forEach(function(a){ a.addEventListener('click',function(e){ setCat(a.getAttribute('data-go')); $('#links').classList.remove('on'); if(a.classList.contains('cat')) document.getElementById('shop').scrollIntoView(); }); });
+  $('#q').addEventListener('input',function(){ st.q=this.value.trim().toLowerCase(); render(); });
+  $('#sort').addEventListener('change',function(){ st.sort=this.value; render(); });
+
+  function offPct(x){ return x.m? Math.round((x.m-x.p)/x.m*100):0; }
+  function card(x){
+    var b = x.m? '<span class="badge off">'+offPct(x)+'% OFF</span>' : x.nw? '<span class="badge new">NEW</span>' : x.best? '<span class="badge">★ Bestseller</span>':'';
+    if(x.m && x.best) b='<span class="badge off">'+offPct(x)+'% OFF</span>';
+    return '<article class="card"><div class="pic" data-open="'+x.id+'"><img src="img/'+x.img+'.jpg" alt="'+x.n+'" loading="lazy">'+b+
+      '<button class="heart'+(wish.indexOf(x.id)>-1?' on':'')+'" data-wish="'+x.id+'" type="button" aria-label="Add to wishlist">'+(wish.indexOf(x.id)>-1?'♥':'♡')+'</button>'+
+      '<button class="qv" data-open="'+x.id+'" type="button">Quick view</button></div>'+
+      '<div class="info"><small>'+x.f+'</small><h4>'+x.n+'</h4><div class="rate"><b>★ '+x.r.toFixed(1)+'</b> ('+x.rv+')</div>'+
+      '<div class="price"><b>'+inr(x.p)+'</b>'+(x.m?'<s>'+inr(x.m)+'</s><em>'+offPct(x)+'% off</em>':'')+'</div>'+
+      '<button class="btn sm ol add" data-open="'+x.id+'" type="button">'+(x.sz||x.c==='Sarees'?'Choose options':'Add to bag')+'</button></div></article>';
+  }
+  function render(){
+    var L=P.filter(function(x){
+      if(st.cat==='New'&&!x.nw) return false;
+      if(st.cat==='Sale'&&!x.m) return false;
+      if(['All','New','Sale'].indexOf(st.cat)<0&&x.c!==st.cat) return false;
+      if(st.q&&(x.n+' '+x.f+' '+x.c+' '+x.d).toLowerCase().indexOf(st.q)<0) return false;
+      return true;
+    });
+    L.sort(function(a,b){ return st.sort==='lo'?a.p-b.p: st.sort==='hi'?b.p-a.p: st.sort==='new'?((b.nw||0)-(a.nw||0))||a.ord-b.ord : ((b.best||0)-(a.best||0))||(b.rv-a.rv); });
+    $('#grid').innerHTML=L.map(card).join('');
+    $('#empty').style.display=L.length?'none':'block';
+    $('#count').textContent='Showing '+L.length+' of '+P.length+' products'+(st.cat!=='All'?' in '+(st.cat==='New'?'New arrivals':st.cat):'');
+  }
+  $('#grid').addEventListener('click',function(e){
+    var w=e.target.closest('[data-wish]'); if(w){ toggleWish(+w.getAttribute('data-wish')); return; }
+    var o=e.target.closest('[data-open]'); if(o) openP(+o.getAttribute('data-open'));
+  });
+  function toggleWish(id){ var i=wish.indexOf(id); if(i>-1){wish.splice(i,1);toast('Removed from wishlist')}else{wish.push(id);toast('♥ Added to wishlist')} save(); counts(); render(); if(cur&&cur.id===id) $('#pmWish').textContent=(wish.indexOf(id)>-1?'♥ Wishlisted':'♡ Wishlist'); }
+  $('#wishBtn').addEventListener('click',function(){ if(!wish.length){toast('Your wishlist is empty. Tap ♡ on any product.');return;} st.q=''; $('#q').value=''; var L=wish.slice(); $('#grid').innerHTML=P.filter(function(x){return L.indexOf(x.id)>-1}).map(card).join(''); $('#count').textContent='Your wishlist: '+L.length+' item'+(L.length>1?'s':'')+' · tap a category to see all'; $$('.chip').forEach(function(b){b.classList.remove('on')}); document.getElementById('shop').scrollIntoView(); });
+
+  // product modal
+  var cur=null, curSize=null;
+  function openP(id){
+    var x=byId(id); cur=x; curSize=null;
+    $('#pmImg').src='img/'+x.img+'.jpg'; $('#pmImg').alt=x.n;
+    $('#pmCat').textContent=x.c; $('#pmName').textContent=x.n;
+    $('#pmRate').innerHTML='<b>★ '+x.r.toFixed(1)+'</b> · '+x.rv+' reviews (sample)';
+    $('#pmPrice').innerHTML='<b>'+inr(x.p)+'</b>'+(x.m?'<s>'+inr(x.m)+'</s><em>'+offPct(x)+'% off</em>':'')+'<small style="color:var(--mut)">incl. of all taxes</small>';
+    $('#pmDesc').textContent=x.d;
+    var saree=x.c==='Sarees';
+    $('#pmSizeWrap').style.display=x.sz?'block':'none';
+    $('#pmSizes').innerHTML=(x.sz||[]).map(function(s){return '<button class="sz" type="button" data-s="'+s+'">'+s+'</button>'}).join('');
+    $('#pmStitchWrap').style.display=saree?'flex':'none'; $('#pmStitch').checked=false;
+    $('#pmSpec').innerHTML='<dt>Fabric</dt><dd>'+x.f+'</dd>'+(saree?'<dt>Length</dt><dd>5.5 m saree + 0.8 m blouse piece</dd><dt>Extras</dt><dd>Free fall &amp; pico</dd>':'')+'<dt>Care</dt><dd>'+(saree||x.c==='Lehengas'?'Dry clean only':'Gentle hand wash')+'</dd><dt>Ships in</dt><dd>1–2 days from Ahmedabad</dd>';
+    $('#pmErr').textContent=''; $('#pinMsg').textContent='';
+    $('#pmWish').textContent=(wish.indexOf(x.id)>-1?'♥ Wishlisted':'♡ Wishlist');
+    $('#pm').classList.add('on'); document.body.style.overflow='hidden';
+  }
+  $('#pmSizes').addEventListener('click',function(e){ var b=e.target.closest('.sz'); if(!b)return; curSize=b.getAttribute('data-s'); $$('.sz').forEach(function(z){z.classList.toggle('on',z===b)}); $('#pmErr').textContent=''; });
+  $('#pmWish').addEventListener('click',function(){ toggleWish(cur.id); });
+  $('#pinBtn').addEventListener('click',function(){
+    var v=$('#pinIn').value.trim(), m=$('#pinMsg');
+    if(!/^[1-9][0-9]{5}$/.test(v)){ m.style.color='#b91c1c'; m.textContent='Please enter a valid 6-digit pincode.'; return; }
+    var d=/^38[0-2]/.test(v)?'1–2 days':/^3[6-9]/.test(v)?'2–4 days':'4–7 days';
+    m.style.color='var(--ok)'; m.textContent='✓ Delivery to '+v+' in '+d+'. Cash on delivery available.';
+  });
+  $('#pmAdd').addEventListener('click',function(){
+    if(cur.sz&&!curSize){ $('#pmErr').textContent='Please select a size.'; return; }
+    var stitch=cur.c==='Sarees'&&$('#pmStitch').checked;
+    var key=cur.id+'|'+(curSize||'')+'|'+(stitch?1:0);
+    var f=cart.filter(function(i){return i.k===key})[0];
+    if(f) f.q++; else cart.push({k:key,id:cur.id,s:curSize,st:stitch,q:1});
+    save(); counts(); closeM(); toast('✓ '+cur.n+' added to bag');
+  });
+  function closeM(){ $$('.modal').forEach(function(m){m.classList.remove('on')}); if(!$('#drawer').classList.contains('on')) document.body.style.overflow=''; }
+  $$('[data-close]').forEach(function(b){ b.addEventListener('click',closeM); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeM(); closeD(); } });
+
+  // cart
+  function line(i){ var x=byId(i.id); return (x.p+(i.st?650:0))*i.q; }
+  function totals(pay){
+    var sub=cart.reduce(function(s,i){return s+line(i)},0), disc=0;
+    if(coupon==='VASTRA15'&&sub>=4999) disc=sub*.15;
+    if(coupon==='FIRST10') disc=sub*.10;
+    var after=sub-disc, del=(sub===0||after>=FREE)?0:SHIPFEE, cod=pay==='cod'?CODFEE:0;
+    return {sub:sub,disc:disc,del:del,cod:cod,tot:after+del+cod,n:cart.reduce(function(s,i){return s+i.q},0)};
+  }
+  function counts(){
+    var t=totals(), c=$('#ccnt'), w=$('#wcnt');
+    c.textContent=t.n; c.classList.toggle('z',!t.n); w.textContent=wish.length; w.classList.toggle('z',!wish.length);
+    $('#mbar').classList.toggle('hide',!t.n||$('#drawer').classList.contains('on')); $('#mbarL').textContent='🛍️ '+t.n+' item'+(t.n>1?'s':'')+' · '+inr(t.tot);
+    drawCart();
+  }
+  function drawCart(){
+    var t=totals();
+    $('#dTitle').textContent='Your bag ('+t.n+')';
+    if(!cart.length){ $('#items').innerHTML='<div class="emptyc"><span>🛍️</span><p>Your bag is empty.</p><p>Explore our sarees and lehengas to get started.</p><br><button class="btn sm" type="button" id="goShop">Start shopping</button></div>'; $('#df').style.display='none'; $('#ship').style.display='none'; var g=$('#goShop'); g&&g.addEventListener('click',function(){closeD();document.getElementById('shop').scrollIntoView()}); return; }
+    $('#df').style.display='grid'; $('#ship').style.display='block';
+    $('#items').innerHTML=cart.map(function(i,idx){ var x=byId(i.id); return '<div class="it"><img src="img/'+x.img+'.jpg" alt=""><div class="d"><b>'+x.n+'</b><small>'+(i.s?'Size: '+i.s:'Free size')+(i.st?' · Blouse stitching':'')+'</small><br><span class="qty"><button type="button" data-q="'+idx+'" data-d="-1" aria-label="Less">−</button><span>'+i.q+'</span><button type="button" data-q="'+idx+'" data-d="1" aria-label="More">+</button></span><button class="rm" data-rm="'+idx+'" type="button">Remove</button></div><div class="p">'+inr(line(i))+'</div></div>'; }).join('');
+    var left=FREE-(t.sub-t.disc);
+    $('#ship').innerHTML=(left>0?'Add <b>'+inr(left)+'</b> more for <b>free delivery</b>':'🎉 You get <b>free delivery</b>!')+'<div class="bar"><i style="width:'+Math.min(100,(t.sub-t.disc)/FREE*100)+'%"></i></div>';
+    $('#sub').textContent=inr(t.sub);
+    $('#discRow').style.display=t.disc?'flex':'none'; $('#discL').textContent='Coupon '+coupon; $('#disc').textContent='− '+inr(t.disc);
+    $('#del').textContent=t.del?inr(t.del):'Free'; $('#tot').textContent=inr(t.tot);
+  }
+  $('#items').addEventListener('click',function(e){
+    var q=e.target.closest('[data-q]'), r=e.target.closest('[data-rm]');
+    if(q){ var i=cart[+q.getAttribute('data-q')]; i.q+=+q.getAttribute('data-d'); if(i.q<1) cart.splice(+q.getAttribute('data-q'),1); }
+    if(r) cart.splice(+r.getAttribute('data-rm'),1);
+    if(q||r){ if(coupon==='VASTRA15'&&totals().sub<4999){ $('#cmsg').style.color='#b91c1c'; $('#cmsg').textContent='VASTRA15 needs a bag total of ₹4,999 or more.'; } save(); counts(); }
+  });
+  $('#capply').addEventListener('click',function(){
+    var v=$('#cin').value.trim().toUpperCase(), m=$('#cmsg'), sub=totals().sub;
+    if(v==='VASTRA15'){ if(sub<4999){ m.style.color='#b91c1c'; m.textContent='VASTRA15 works on bags of ₹4,999 or more.'; coupon=null; } else { coupon=v; m.style.color='var(--ok)'; m.textContent='✓ VASTRA15 applied: 15% off!'; } }
+    else if(v==='FIRST10'){ coupon=v; m.style.color='var(--ok)'; m.textContent='✓ FIRST10 applied: 10% off your first order.'; }
+    else { coupon=null; m.style.color='#b91c1c'; m.textContent=v?'This code is not valid. Try VASTRA15 or FIRST10.':'Enter a coupon code.'; }
+    drawCart(); counts();
+  });
+  $('#copyCode').addEventListener('click',function(){ try{navigator.clipboard.writeText('VASTRA15')}catch(e){} $('#cin').value='VASTRA15'; toast('Code VASTRA15 copied. Apply it in your bag.'); });
+  function openD(){ $('#drawer').classList.add('on'); $('#ov').classList.add('on'); document.body.style.overflow='hidden'; counts(); }
+  function closeD(){ $('#drawer').classList.remove('on'); $('#ov').classList.remove('on'); document.body.style.overflow=''; counts(); }
+  $('#cartBtn').addEventListener('click',openD); $('#mbar').addEventListener('click',openD);
+  $('#dClose').addEventListener('click',closeD); $('#ov').addEventListener('click',closeD);
+
+  // checkout
+  var co={step:1,pay:'upi',ship:'home'};
+  function coRender(){
+    var t=totals(co.pay), box=$('#coIn');
+    var steps='<div class="stp"><span class="on"></span><span class="'+(co.step>1?'on':'')+'"></span><span class="'+(co.step>2?'on':'')+'"></span></div>';
+    var sum='<div class="sumbox"><div class="row"><span>'+t.n+' item'+(t.n>1?'s':'')+'</span><span>'+inr(t.sub)+'</span></div>'+(t.disc?'<div class="row disc"><span>Coupon '+coupon+'</span><span>− '+inr(t.disc)+'</span></div>':'')+'<div class="row"><span>Delivery</span><span>'+(co.ship==='pickup'?'Store pickup (free)':t.del?inr(t.del):'Free')+'</span></div>'+(t.cod?'<div class="row"><span>COD fee</span><span>'+inr(t.cod)+'</span></div>':'')+'<div class="row tot"><span>To pay</span><span>'+inr(t.tot-(co.ship==='pickup'?t.del:0))+'</span></div></div>';
+    if(co.step===1){
+      box.innerHTML='<h3>Delivery details</h3><p style="color:var(--mut)">Step 1 of 2 · we\'ll send order updates on WhatsApp</p>'+steps+
+      '<div class="fgrid"><label>Full name<input id="cName" value="'+(co.name||'')+'" placeholder="e.g. Priya Shah"></label><label>Mobile (WhatsApp)<input id="cPh" inputmode="tel" maxlength="10" value="'+(co.ph||'')+'" placeholder="10-digit mobile"></label>'+
+      '<label class="full">Delivery method<select id="cShip"><option value="home"'+(co.ship==='home'?' selected':'')+'>Home delivery</option><option value="pickup"'+(co.ship==='pickup'?' selected':'')+'>Store pickup, Law Garden (free)</option></select></label>'+
+      '<label class="full" id="addrL">Address<textarea id="cAddr" rows="2" placeholder="House no., street, area">'+(co.addr||'')+'</textarea></label>'+
+      '<label id="pinL">Pincode<input id="cPin" inputmode="numeric" maxlength="6" value="'+(co.pin||'')+'" placeholder="380006"></label><label id="cityL">City<input id="cCity" value="'+(co.city||'')+'" placeholder="Ahmedabad"></label></div>'+
+      '<div class="err" id="cErr" style="margin-top:8px"></div><button class="btn full" id="cNext" type="button">Continue to payment →</button>'+sum;
+      var tog=function(){ var p=$('#cShip').value==='pickup'; ['#addrL','#pinL','#cityL'].forEach(function(s){$(s).style.display=p?'none':'flex'}); };
+      $('#cShip').addEventListener('change',function(){ co.ship=this.value; tog(); });
+      tog();
+      $('#cNext').addEventListener('click',function(){
+        co.name=$('#cName').value.trim(); co.ph=$('#cPh').value.trim(); co.addr=$('#cAddr').value.trim(); co.pin=$('#cPin').value.trim(); co.city=$('#cCity').value.trim(); co.ship=$('#cShip').value;
+        var e='';
+        if(!co.name) e='Please enter your name.'; else if(!/^[6-9][0-9]{9}$/.test(co.ph)) e='Please enter a valid 10-digit mobile number.';
+        else if(co.ship==='home'&&(!co.addr||!/^[1-9][0-9]{5}$/.test(co.pin)||!co.city)) e='Please fill in your full address, pincode and city.';
+        if(e){ $('#cErr').textContent=e; return; }
+        co.step=2; coRender();
+      });
+    } else if(co.step===2){
+      var opt=function(v,ic,b,s){ return '<label class="pay-o'+(co.pay===v?' on':'')+'"><input type="radio" name="pay" value="'+v+'"'+(co.pay===v?' checked':'')+'><span style="font-size:24px">'+ic+'</span><span><b>'+b+'</b><small>'+s+'</small></span></label>'; };
+      box.innerHTML='<h3>Payment</h3><p style="color:var(--mut)">Step 2 of 2 · 100% secure payment</p>'+steps+
+      '<div class="pays">'+opt('upi','📱','UPI','Google Pay, PhonePe, Paytm, BHIM')+opt('card','💳','Credit / debit card','Visa, Mastercard, RuPay')+opt('nb','🏦','Net banking','All major Indian banks')+opt('cod','💵','Cash on delivery','Pay when your order arrives · +₹49')+'</div>'+
+      sum+'<div class="mact" style="margin-top:16px"><button class="btn ol" id="cBack" type="button">← Back</button><button class="btn" id="cPlace" type="button" style="flex:1">'+(co.pay==='cod'?'Place order':'Pay '+inr(t.tot-(co.ship==='pickup'?t.del:0)))+'</button></div>';
+      $$('input[name=pay]').forEach(function(r){ r.addEventListener('change',function(){ co.pay=this.value; coRender(); }); });
+      $('#cBack').addEventListener('click',function(){ co.step=1; coRender(); });
+      $('#cPlace').addEventListener('click',function(){ co.step=3; co.oid='VST'+String(Date.now()).slice(-6); co.paid=t.tot-(co.ship==='pickup'?t.del:0); co.items=cart.map(function(i){return i.q+' × '+byId(i.id).n+(i.s?' ('+i.s+')':'')}); cart=[]; coupon=null; $('#cin').value=''; $('#cmsg').textContent=''; save(); counts(); coRender(); });
+    } else {
+      var pm={upi:'UPI',card:'Card',nb:'Net banking',cod:'Cash on delivery'}[co.pay];
+      box.innerHTML='<div class="done"><div class="tick">✓</div><h3>Thank you, '+co.name.split(' ')[0]+'!</h3><p style="color:var(--mut)">Your order has been placed.</p><span class="oid">Order '+co.oid+'</span>'+
+      '<div class="sumbox" style="text-align:left">'+co.items.map(function(s){return '<div>'+s+'</div>'}).join('')+'<div class="row tot"><span>'+(co.pay==='cod'?'To pay on delivery':'Paid by '+pm)+'</span><span>'+inr(co.paid)+'</span></div><div style="color:var(--mut)">'+(co.ship==='pickup'?'Ready for pickup at our Law Garden store today.':'Delivering to '+co.city+' '+co.pin+'. Tracking link will come on WhatsApp.')+'</div></div>'+
+      '<div class="note">🧪 <b>This is a demo.</b> No payment was taken and no order was created. On a real store, payment goes through a secure gateway like Razorpay and the shop gets the order instantly on WhatsApp and in a simple dashboard.</div>'+
+      '<div class="mact" style="justify-content:center;margin-top:18px"><button class="btn ol" data-close type="button">Continue shopping</button><a class="btn" href="../portfolio/#contact" data-port>Get this for my shop →</a></div></div>';
+      box.querySelector('[data-close]').addEventListener('click',function(){ co.step=1; closeM(); });
+      var pa=box.querySelector('[data-port]'); pa.href=pa.getAttribute('href').replace('../portfolio/',root);
+    }
+  }
+  $('#checkout').addEventListener('click',function(){ if(!cart.length) return; closeD(); co.step=1; coRender(); $('#cm').classList.add('on'); document.body.style.overflow='hidden'; });
+
+  // video call form
+  var vd=$('#vd'); var tm=new Date(Date.now()+864e5); vd.min=tm.toISOString().slice(0,10);
+  $('#vform').addEventListener('submit',function(e){ e.preventDefault(); var ok=$('#vok'); ok.style.display='block'; ok.innerHTML='✅ Thank you, '+$('#vn').value.split(' ')[0]+'! On a real website our stylist would now message you on WhatsApp to confirm a time for your <b>'+$('#vl').value.toLowerCase()+'</b> video call. <b>This is a demo</b>, so nothing was sent.'; this.reset(); });
+
+  // countdown (rolling 3 days for the demo)
+  var end=Date.now()+ (2*864e5 + 14*36e5 + 37*6e4);
+  function tick(){ var s=Math.max(0,Math.floor((end-Date.now())/1000)); $('#cdD').textContent=Math.floor(s/86400); $('#cdH').textContent=('0'+Math.floor(s%86400/3600)).slice(-2); $('#cdM').textContent=('0'+Math.floor(s%3600/60)).slice(-2); $('#cdS').textContent=('0'+s%60).slice(-2); }
+  tick(); setInterval(tick,1000);
+
+  // nav
+  $('#burger').addEventListener('click',function(){ $('#links').classList.toggle('on'); });
+
+  render(); counts();
+
+  // reveal
+  var els=$$('.reveal');
+  if('IntersectionObserver'in window&&window.self===window.top){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(e){io.observe(e)})}
+  else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
